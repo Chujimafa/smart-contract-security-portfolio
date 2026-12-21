@@ -2,30 +2,17 @@
 
 > Smart Contract Security Researcher
 
-**[LinkedIn](https://www.linkedin.com/in/chujun-fan-9354a0201)** · **[GitHub](https://github.com/Chujimafa)**
-
-I taught myself smart contract security on EVM and Solana. Full-time in web3 audit contests since May 2026. I like logic puzzles and finding bugs.
-
+**[LinkedIn](https://www.linkedin.com/in/chujun-fan-9354a0201)** 
 ---
 
 ## 🏆 Public Contests & Bug Bounties
 
-HackenProof Profile - https://hackenproof.com/hackers/mafa
-
-| Date | Contest | Platform | Findings | Report |
+| Date | Contest | Platform | Findings | Finding Reports |
 |---|---|---|---|---|
-| Sep '26 | [Rain USDR](https://dashboard.hackenproof.com/user/programs/rain-usdr-smart-contract-audit-contest-sept-2026) | HackenProof | 3 High | [Findings](./reports/rain-usdr-contracts) |
+| Sep '26 | [Rain USDR](https://dashboard.hackenproof.com/user/programs/rain-usdr-smart-contract-audit-contest-sept-2026) | HackenProof | 3 High | [View](./findings/rain-usdr-contracts) |
+| Oct–Nov '26 | [Revert v4lend](https://cantina.xyz/code/e275368c-547d-4d91-a418-053ad31082a8/overview) | Cantina | 1 High, 4 Medium | [View](./findings/revert-v4lend) |
+| Nov–Dec '26 | Onlend | Sherlock (Audit Engine) | 1 Medium | - |
 
-
-## CodeHawks
-
-| Date | Contest | Findings | Report |
-|---|---|---|---|
-| Dec '25 | [MultiSig Timelock](https://codehawks.cyfrin.io/c/2025-12-multisig-timelock) | 1 High, 1 Medium, 1 Low | [Findings](./competitive-audit/CodeHawks/Multisig_TimeLock_Results_and_Findings.md) |
-| Nov '25 | [BriVault](https://codehawks.cyfrin.io/c/2025-11-brivault) | 3 High, 1 Medium | [Findings](./competitive-audit/CodeHawks/BriVault_Results_and_Findings.md) |
-| Jul '25 | [Beatland Festival](https://codehawks.cyfrin.io/c/2025-07-beatland-festival) | 1 High, 2 Medium | [Findings](./competitive-audit/CodeHawks/Beatland_Festival_Results_and_Findings.md) |
-
----
 
 ## Research & Publications
 
